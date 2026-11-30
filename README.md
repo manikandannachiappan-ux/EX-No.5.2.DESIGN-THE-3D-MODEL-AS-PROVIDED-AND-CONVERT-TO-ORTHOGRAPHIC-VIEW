@@ -24,11 +24,15 @@ To create orthographic view of given 3D model
 
 <img width="558" height="741" alt="Screenshot 2026-11-30 203220" src="https://github.com/user-attachments/assets/f2a89989-8b7f-4a01-98c0-0b6894e8f891" />
 
+
+
 <img width="177" height="165" alt="Screenshot 2026-11-30 203230" src="https://github.com/user-attachments/assets/d2628162-848c-4b02-bb27-88f5585dd508" />
 
       5. Draw a square measuring 30 mm × 30 mm.
       6. Finish the sketch and use Extrude to make the square 4 mm thick.
 <img width="305" height="112" alt="Screenshot 2026-11-30 203409" src="https://github.com/user-attachments/assets/72007868-0a15-4e26-a568-6d331dfae35c" />
+
+
 
 <img width="643" height="737" alt="Screenshot 2026-11-30 203422" src="https://github.com/user-attachments/assets/a4565dfe-7d48-4546-9354-e8562f035ff2" />
 
